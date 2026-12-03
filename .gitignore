@@ -35,3 +35,10 @@ guilds.json.*
 
 # Database
 backend/data/
+
+# Local notes / docs
+port.md
+update.md
+backend/analyze.md
+.claude/agent/
+backend/fanding_full_page.html
